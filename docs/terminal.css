@@ -13,6 +13,7 @@
 
 .terminal-style-ui {
   --ttu-cell: 1ch;
+  --ttu-cell: round(nearest, 1ch, 0.015625px);
   /* 字体：Monaco 为主（iTerm 默认观感），中文回退 PingFang（观感优先） */
   font-family: Monaco, "PingFang SC", monospace;
   font-size: var(--ttu-font-size, 13px);
